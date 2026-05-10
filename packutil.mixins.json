@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "com.example.addon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PackUtilClickableWidgetMixin",
+    "PackUtilHandledScreenMixin",
+    "PackUtilCreativeScreenMixin",
+    "PackUtilGameRendererMixin",
+    "PackUtilInGameHudMixin",
+    "PackUtilShaderLoaderMixin",
+    "PackUtilClientConnectionMixin",
+    "PackUtilClientCommonNetworkHandlerMixin",
+    "PackUtilMultiplayerScreenMixin",
+    "PackUtilSignEditScreenMixin",
+    "PackUtilScreenMixin",
+    "PackUtilSleepingChatScreenMixin",
+    "PackUtilBookScreenMixin",
+    "PackUtilBookEditScreenMixin",
+    "PackUtilChatScreenMixin",
+    "PackUtilRecipeBookScreenMixin",
+    "accessor.PackUtilScreenAccessor",
+    "accessor.PackUtilHandledScreenAccessor",
+    "accessor.PackUtilClientConnectionAccessor",
+    "PackUtilMinecraftClientMixin",
+    "PackUtilClientPlayNetworkHandlerMixin",
+    "PackUtilRenderSystemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
